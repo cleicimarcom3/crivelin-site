@@ -59,6 +59,10 @@ h2{font-size:clamp(34px,4.4vw,50px);color:var(--vinho)}
 .medica .foto{width:100%;max-width:440px;border-radius:6px}
 .medica p{margin-top:18px;max-width:36em}
 .reg{font-weight:600;color:var(--vinho)}
+.conv{list-style:none;margin:48px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.conv li{display:flex;flex-direction:column;border:1px solid var(--linha);border-radius:6px;padding:28px 20px 20px;text-align:center}
+.conv img{width:100%;height:120px;object-fit:contain}
+.conv span{margin-top:20px;font-size:15px;font-weight:500}
 .contato{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:start}
 dl{margin:0}
 dl div{padding:18px 0;border-bottom:1px solid var(--linha)}
@@ -76,6 +80,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px 40px;flex-wrap:
   .hero .simb{order:-1;width:130px;margin-bottom:32px}
   .areas div,.areas div+div{padding:26px 0;border-left:0;border-bottom:1px solid var(--linha)}
   .medica,.contato{gap:40px}
+  .conv{grid-template-columns:1fr 1fr;gap:14px}.conv li{padding:20px 14px 16px}.conv img{height:92px}
   .btn{width:100%}nav .btn{width:auto;padding:0 18px;font-size:14px}nav .ag{display:none}
   section{padding:66px 0}
 }
@@ -90,6 +95,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px 40px;flex-wrap:
     <nav aria-label="Principal">
       <a href="#exames">Exames</a>
       <a href="#medica">Dra. Mariana</a>
+      <a href="#convenios">Convênios</a>
       <a href="#contato">Contato</a>
       <a class="btn ouro" href="https://crivelin.webris.com.br/paciente/" target="_blank" rel="noopener">Resultado de Exames</a>
       <a class="btn ag" href="https://wa.me/5564999680178" target="_blank" rel="noopener">Agendar</a>
@@ -135,7 +141,20 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px 40px;flex-wrap:
   </div>
 </section>
 
-<section id="contato">
+<section id="convenios">
+  <div class="wrap">
+    <h2>Conv&ecirc;nios atendidos</h2>
+    <p class="intro">Tem um destes conv&ecirc;nios? Avise a equipe ao agendar o seu exame.</p>
+    <ul class="conv">
+      <li><img src="assets/convenio-amorsaude.svg" alt="" width="178" height="52"><span>AmorSa&uacute;de</span></li>
+      <li><img src="assets/convenio-vip.png" alt="" width="678" height="356"><span>Vip Cart&atilde;o</span></li>
+      <li><img src="assets/convenio-assapec.png" alt="" width="560" height="250"><span>Assapec</span></li>
+      <li><img src="assets/convenio-acao-social.png" alt="" width="400" height="400"><span>A&ccedil;&atilde;o Social (Legion&aacute;rias)</span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="contato" class="creme">
   <div class="wrap contato">
     <div>
       <h2>Agende seu horário</h2>
