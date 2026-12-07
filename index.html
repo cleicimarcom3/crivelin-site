@@ -29,12 +29,14 @@ header{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid 
 .topo{display:flex;align-items:center;justify-content:space-between;height:84px;gap:20px}
 .marca{display:flex;align-items:center;gap:12px;text-decoration:none;font:600 30px/1 'Cormorant Garamond',Georgia,serif;color:var(--vinho)}
 .marca img{height:50px;width:auto}
-nav{display:flex;align-items:center;gap:30px;font-size:15px;font-weight:500}
+nav{display:flex;align-items:center;gap:22px;white-space:nowrap;font-size:15px;font-weight:500}
 nav a{text-decoration:none}
 nav a:not(.btn):hover{color:var(--rosa)}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 28px;border-radius:999px;font-weight:600;font-size:16px;text-decoration:none;background:var(--vinho);color:#fff;transition:background .15s}
 .btn:hover{background:var(--vinho-esc)}
 nav .btn{min-height:44px;padding:0 22px;font-size:15px}
+.btn.ouro{background:var(--ouro);color:#4A2230}
+.btn.ouro:hover{background:#DDB26C}
 .btn.claro{background:#fff;color:var(--vinho-esc)}
 .btn.claro:hover{background:var(--creme)}
 .btn.contorno{background:none;border:1px solid rgba(255,255,255,.65)}
@@ -74,9 +76,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px 40px;flex-wrap:
   .hero .simb{order:-1;width:130px;margin-bottom:32px}
   .areas div,.areas div+div{padding:26px 0;border-left:0;border-bottom:1px solid var(--linha)}
   .medica,.contato{gap:40px}
-  .btn{width:100%}nav .btn{width:auto}
+  .btn{width:100%}nav .btn{width:auto;padding:0 18px;font-size:14px}nav .ag{display:none}
   section{padding:66px 0}
 }
+@media (max-width:430px){.wrap{padding:0 18px}.topo{gap:10px}.marca{font-size:23px;gap:8px}.marca img{height:36px}nav .btn{font-size:13px;padding:0 13px}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
@@ -88,7 +91,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px 40px;flex-wrap:
       <a href="#exames">Exames</a>
       <a href="#medica">Dra. Mariana</a>
       <a href="#contato">Contato</a>
-      <a class="btn" href="https://wa.me/5564999680178" target="_blank" rel="noopener">Agendar</a>
+      <a class="btn ouro" href="https://crivelin.webris.com.br/paciente/" target="_blank" rel="noopener">Resultado de Exames</a>
+      <a class="btn ag" href="https://wa.me/5564999680178" target="_blank" rel="noopener">Agendar</a>
     </nav>
   </div>
 </header>
@@ -100,6 +104,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px 40px;flex-wrap:
       <h1>Cuidado completo em um só lugar</h1>
       <p>Diagnóstico da mulher e especialidades no centro de Catalão, com precisão, prevenção e atenção à sua história.</p>
       <div class="acoes">
+        <a class="btn ouro" href="https://crivelin.webris.com.br/paciente/" target="_blank" rel="noopener">Resultado de Exames</a>
         <a class="btn claro" href="https://wa.me/5564999680178" target="_blank" rel="noopener">Agendar pelo WhatsApp</a>
         <a class="btn contorno" href="https://www.google.com/maps/dir/?api=1&amp;destination=Av.+20+de+Agosto%2C+709%2C+Centro%2C+Catal%C3%A3o+-+GO%2C+75701-010" target="_blank" rel="noopener">Como chegar</a>
       </div>
